@@ -1,6 +1,6 @@
 cask "pharos" do
-  version "2.7.201"
-  sha256 "bd82dade1e0f7bcbb58ad51a7dd985796c0dd389e516e2959c3aff22b4e402b7"
+  version "2.7.202"
+  sha256 "f08ded8095868ad0ee725fa4760f0892d0c43108c1b21c91b5cdd7e4d66008e6"
 
   url "https://github.com/NeodymiumPhish/Pharos/releases/download/v#{version}/Pharos-v#{version}.dmg"
   name "Pharos"
