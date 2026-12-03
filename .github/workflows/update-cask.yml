@@ -11,7 +11,7 @@ on:
 
 jobs:
   update-cask:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -29,8 +29,8 @@ jobs:
           echo "Updating to version $VERSION"
 
           DMG_URL="https://github.com/NeodymiumPhish/Pharos/releases/download/v${VERSION}/Pharos-v${VERSION}.dmg"
-          curl -L -o pharos.dmg "$DMG_URL"
-          SHA256=$(shasum -a 256 pharos.dmg | cut -d ' ' -f 1)
+          curl -fsSL -o pharos.dmg "$DMG_URL"
+          SHA256=$(sha256sum pharos.dmg | cut -d ' ' -f 1)
           rm pharos.dmg
 
           echo "SHA256: $SHA256"
